@@ -1,0 +1,60 @@
+# .NET Core 專案忽略檔案
+# 建置結果
+bin/
+obj/
+
+# Visual Studio 檔案
+.vs/
+.vscode/
+*.user
+*.userosscache
+*.suo
+*.userprefs
+.editorconfig
+
+# 執行階段檔案
+*.dll
+*.exe
+*.pdb
+*.cache
+
+# NuGet 套件
+*.nupkg
+packages/
+*.nuget.props
+*.nuget.targets
+
+# MSTest 測試結果
+TestResults/
+
+# 建置記錄
+*.binlog
+msbuild.log
+
+# 發佈設定檔
+PublishProfiles/
+*.pubxml
+*.pubxml.user
+
+# Azure App Service 設定
+*.publishsettings
+
+# 日誌檔案
+*.log
+
+# 環境特定設定檔案
+appsettings.Development.json
+appsettings.Local.json
+appsettings.*.json
+!appsettings.json
+
+# IDE 特定檔案
+.idea/
+*.sln.iml
+_ReSharper*/
+*.[Rr]e[Ss]harper
+*.DotSettings.user
+
+# OS 特定檔案
+.DS_Store
+Thumbs.db
